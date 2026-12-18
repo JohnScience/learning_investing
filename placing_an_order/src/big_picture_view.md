@@ -1,4 +1,4 @@
-# Placing an Order
+# The Big Picture View
 
 What happens when you click a button to place a buy or sell order?
 
@@ -10,5 +10,3 @@ What happens when you click a button to place a buy or sell order?
 6. **Execution Reporting**: Execution reports are sent to the broker, which updates the order status and consolidates fills.
 7. **Clearing**: The resulting trade obligations are calculated and prepared for settlement.
 8. **Settlement**: Securities and cash are delivered through the relevant settlement infrastructure. For most Canadian and US equities, settlement normally occurs on T+1 (one business day after the trade date).
-
-
