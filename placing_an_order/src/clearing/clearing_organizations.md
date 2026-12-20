@@ -4,6 +4,8 @@
 
 A clearing organization is an institution responsible for processing executed financial transactions after trading and before settlement.
 
+Clearing organizations do not normally interact directly with every investor or trader. They interact primarily with exchanges, trading venues, clearing members, settlement institutions, and other financial market infrastructure providers.
+
 Clearing organizations provide infrastructure and services for validating trades, establishing settlement obligations, managing counterparty exposure, and coordinating the transfer of securities and funds.
 
 Depending on the market and clearing arrangement, a clearing organization may operate as a central counterparty (CCP), provide trade processing and netting services, or facilitate other post-trade activities.
