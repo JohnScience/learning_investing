@@ -69,3 +69,9 @@ FIX distinguishes between the event being reported and the resulting order statu
 For example, a report can have an execution type of `Trade` while the order status is `Partially Filled`.
 
 These distinctions are particularly useful when studying FIX-based trading systems and implementing order management systems (OMS).
+
+## Review Questions
+
+1. How do venue-to-broker and broker-to-client reporting reflect different responsibilities?
+2. How do `LastQty`, `CumQty`, and `LeavesQty` describe one event and the overall order together?
+3. Why can an execution report have `Trade` as its execution type while the order is only partially filled?

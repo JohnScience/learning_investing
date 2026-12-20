@@ -23,3 +23,9 @@ Systems may apply matching, eligibility, authorization, and risk controls before
 A transfer may be linked to payment through delivery versus payment, or it may be free of payment when no payment is associated with that instruction. A book entry should not be treated as final solely because it appears on a screen: finality depends on the system's rules and applicable law.
 
 See [Central Securities Depositories](central_securities_depositories.md), [Delivery versus Payment](delivery_versus_payment.md), and [Settlement Finality](settlement_finality.md).
+
+## Review Questions
+
+1. Why can a CSD transfer an investor's securities through a book entry without moving a certificate?
+2. How can securities remain unavailable despite appearing in a participant's total position?
+3. What evidence would distinguish a recorded delivery from a legally or operationally final settlement?

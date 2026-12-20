@@ -29,3 +29,9 @@ See [Delivery versus Payment](delivery_versus_payment.md) and [Settlement Finali
 ## Reference
 
 - [DTCC: End-of-Day Funds Settlement](https://www.dtcc.com/products-and-services/clearing-settlement-services/equities-settlement/end-of-day-funds-settlement)
+
+## Review Questions
+
+1. How is payment in a securities settlement distinguished from delivery of the securities?
+2. Why might a net funds system require less cash movement than gross settlement?
+3. How does DVP link a cash obligation to securities delivery without eliminating liquidity risk?

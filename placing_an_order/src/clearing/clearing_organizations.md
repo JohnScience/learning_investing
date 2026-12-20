@@ -82,21 +82,9 @@ CDSX supports several post-trade processing functions, including:
 
 ### CDSX Clearing Arrangements
 
-CDSX supports different processing arrangements depending on transaction eligibility and applicable rules.
+CDSX CNS provides CCP clearing and netting for eligible transactions. CDSX Trade-for-Trade processes transactions individually without CCP novation before settlement, leaving the original counterparties exposed to each other until settlement.
 
-**Continuous Net Settlement (CNS)**
-
-- CDS acts as the central counterparty for eligible transactions through novation.
-- Eligible transactions are consolidated into net obligations.
-- CDS manages the resulting counterparty exposure and settlement risk.
-
-**Trade-for-Trade (TFT)**
-
-- Transactions are processed individually rather than consolidated through CNS.
-- No CCP novation occurs before settlement.
-- Original counterparties retain their contractual exposure to each other until settlement.
-
-These arrangements allow CDSX to support both centrally cleared and trade-for-trade transactions.
+See [Central Counterparties](central_counterparties.md) for CCP interposition and [Trade Netting](trade_netting.md) for the distinction between netting and trade-for-trade processing.
 
 ## Clearing Organizations and Settlement Infrastructure
 
@@ -113,19 +101,7 @@ For example:
 | United States | NSCC | CNS | DTC |
 | Canada | CDS | CDSX | CDSX |
 
-The table represents the principal equity infrastructure in each market. Other organizations and services may be involved depending on the security and transaction type.
-
-## Consolidated Comparison
-
-| Characteristic | United States | Canada |
-|---|---|---|
-| Parent / principal infrastructure organization | DTCC | CDS |
-| Primary equity clearing organization | NSCC | CDS |
-| Main clearing service / system | CNS | CNS within CDSX |
-| CCP clearing | Yes | Yes |
-| Multilateral netting | Yes, through CNS | Yes, through CNS |
-| Alternative processing | Non-CNS processing methods | Trade-for-Trade |
-| Securities depository | DTC | CDS |
+The table represents the principal equity infrastructure in each market. Other organizations and services may be involved depending on the security and transaction type. See [US and Canadian Settlement Systems](../settlement/us_and_canadian_settlement_systems.md) for the broader comparison.
 
 ## Summary
 
@@ -136,3 +112,9 @@ In the United States, NSCC provides the principal equity clearing services withi
 In Canada, CDS provides the principal securities clearing and settlement infrastructure through CDSX.
 
 Although both markets rely primarily on CCP clearing and netting for eligible equity transactions, their systems support different processing arrangements depending on transaction eligibility and applicable rules.
+
+## Review Questions
+
+1. How do clearing, depository, and settlement responsibilities differ in the US and Canadian infrastructures?
+2. Why can an organization provide multiple post-trade services without performing every function as CCP?
+3. How does transaction eligibility determine CNS and trade-for-trade processing?

@@ -9,3 +9,9 @@ Examples:
 - Price improvement: A broker or venue provides a better execution price than the displayed quote.
 
 This connects to Price formation rules, which were described in [Order Matching Process](../order_matching/order_matching_process.md).
+
+## Review Questions
+
+1. Why might a marketable order execute at a resting order's price rather than a single “market price”?
+2. How can auction and midpoint price formation differ from continuous execution?
+3. What distinction separates price improvement from a standard resting-order execution?

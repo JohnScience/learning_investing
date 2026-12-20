@@ -34,3 +34,9 @@ See [Settlement Reconciliation](settlement_reconciliation.md) and [Clearing Fail
 ## Reference
 
 - [SEC: Regulation SHO frequently asked questions](https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions-8)
+
+## Review Questions
+
+1. Why does a settlement failure remain an obligation rather than automatically cancelling a trade?
+2. How can a fail to deliver arise without necessarily indicating a deliberate short sale?
+3. What factors determine whether a buy-in or other close-out procedure applies?

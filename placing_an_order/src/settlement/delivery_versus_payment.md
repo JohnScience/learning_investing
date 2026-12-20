@@ -27,3 +27,9 @@ A **free-of-payment (FOP)** instruction transfers securities without an associat
 DVP reduces principal risk but does not eliminate all risks. A party can still face replacement-cost risk from a failed trade, liquidity pressure while waiting for delivery or payment, operational errors, or exposure arising from the custody chain.
 
 See [Settlement Models](settlement_models.md) and [Settlement Finality](settlement_finality.md).
+
+## Review Questions
+
+1. What principal risk does DVP reduce, and why can it remain preferable to separate securities and cash instructions?
+2. How can DVP be combined with net settlement without making every securities and cash leg simultaneous?
+3. Why does FOP transfer create different risk than DVP?

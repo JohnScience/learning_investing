@@ -194,7 +194,7 @@ Other US clearing organizations, including options and futures clearinghouses, u
 
 ### Canada
 
-The Canadian Depository for Securities (CDS) operates Canadian clearing and settlement infrastructure, including CDSX.
+In Canada, CDS Clearing and Depository Services Inc. operates CDSX; see [US and Canadian Settlement Systems](../settlement/us_and_canadian_settlement_systems.md).
 
 Margin and other risk-management requirements depend on the relevant CDS service, participant obligations, and applicable rules.
 
@@ -223,3 +223,10 @@ The main categories include:
 - **Additional margin** — addresses risks not sufficiently captured by standard calculations.
 
 Margin requirements are continuously monitored and may change as positions and market conditions evolve. They are a central component of CCP risk management, alongside collateral management, financial safeguards, and default-management procedures.
+
+## Review Questions
+
+1. How do initial and variation margin address different sources of risk?
+2. Why might portfolio-based margin differ from the sum of position-level margin requirements?
+3. How do margin and collateral differ in a clearing obligation?
+4. Why can a participant meet every collected margin requirement and still face loss in extreme market conditions?

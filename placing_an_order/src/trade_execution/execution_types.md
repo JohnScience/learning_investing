@@ -13,3 +13,9 @@ Orders can execute in different ways depending on their instructions and availab
 | Conditional execution | The order executes only if certain conditions are met, such as a specific price or time. |
 
 An important distinction: aggressive and passive describe how an order interacts with liquidity. They are not separate order-matching algorithms.
+
+## Review Questions
+
+1. How do aggressive and passive behavior differ from full and partial execution?
+2. Why can a conditional or midpoint order execute at a better or different price than a simple market order?
+3. What factors determine whether an order's execution is immediate or delayed?

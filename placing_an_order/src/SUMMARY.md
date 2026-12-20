@@ -21,7 +21,7 @@
     * [Execution Types](trade_execution/execution_types.md)
     * [Execution Price](trade_execution/execution_price.md)
     * [Partial fills and multiple executions](trade_execution/partial_fills_and_multiple_executions.md)
-    * [Execution Reporting](trade_execution/execution_reporting.md)
+    * [Execution Reporting Overview](trade_execution/execution_reporting.md)
     * [Order lifecycle after executions](trade_execution/order_lifecycle_after_executions.md)
     * [Execution Reporting](execution_reporting/execution_reporting.md)
     * [Execution Identifiers](execution_reporting/execution_identifiers.md)

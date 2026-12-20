@@ -14,3 +14,9 @@ A few details are worth highlighting:
 - MATCHNow: Supports randomized call auctions and other mechanisms intended to facilitate interaction between hidden orders.
 
 This is a good example of why classifying an entire exchange under one matching algorithm can be misleading: one operator can run several distinct matching systems.
+
+## Review Questions
+
+1. How do NEO-L, NEO-N, NEO-D, and MATCHNow differ in trading mechanism or priority?
+2. Why can a single operator offer several materially different matching models?
+3. How do NEO-D's hidden liquidity and MATCHNow's auction mechanisms differ from continuous interaction in a transparent order book?

@@ -26,7 +26,15 @@ In Canada, CDS Clearing and Depository Services Inc. provides clearing, settleme
 
 These examples do not imply that every security or transaction in either country uses the same infrastructure.
 
+See [US and Canadian Settlement Systems](us_and_canadian_settlement_systems.md) for the institutional relationships and processing paths.
+
 ## References
 
 - [DTCC: Securities Settlement](https://www.dtcc.com/products-and-services/clearing-settlement-services/equities-settlement/securities-settlement)
 - [CDS: Trade Clearing and Settlement](https://www.cds.ca/participants/settlement-and-clearing/trade-clearing-and-settlement?lang=en)
+
+## Review Questions
+
+1. How does a CSD differ from a CCP in purpose and counterparty role?
+2. Why can a CSD participant hold securities for investors it does not directly identify?
+3. How do DTC and CDSX support securities settlement within their respective national infrastructures?

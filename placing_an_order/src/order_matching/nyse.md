@@ -10,3 +10,9 @@
 NYSE's parity model is particularly interesting. Eligible participants can include floor brokers, designated market makers (DMMs), and electronic book orders. A displayed order that establishes a new best bid or offer can receive setter priority before the remaining parity allocation.
 
 Important distinction: NYSE parity is not ordinary pro-rata allocation. It uses an exchange-specific participant allocation mechanism.
+
+## Review Questions
+
+1. How does NYSE parity differ from strict FIFO allocation?
+2. Why can eligible participants at the same price receive different execution outcomes?
+3. How does setter priority interact with the subsequent parity allocation?

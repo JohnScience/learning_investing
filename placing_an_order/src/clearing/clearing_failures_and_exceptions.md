@@ -128,22 +128,9 @@ See [Margin Requirements](margin_requirements.md) and [Collateral Management](co
 
 ### Settlement Failures
 
-Settlement failures occur when expected cash or securities transfers are not completed.
+Settlement failures occur when expected cash or securities transfers are not completed. The obligation may remain outstanding, and the failure does not necessarily mean that the trade was invalid or the participant formally defaulted.
 
-Examples include:
-
-- Insufficient securities available for delivery.
-- Insufficient cash to complete a payment.
-- Incorrect settlement instructions.
-- Incorrect account information.
-- Failed securities transfers.
-- Failed payment processing.
-- Operational delays at a custodian or settlement institution.
-- Restrictions affecting the relevant securities or accounts.
-
-Settlement failures may result in outstanding obligations, additional costs, and the need for corrective settlement arrangements.
-
-A settlement failure does not necessarily mean that the original trade was invalid or that the participant has formally defaulted.
+See [Settlement Failures and Buy-ins](../settlement/settlement_failures_and_buy_ins.md) for causes, open-fail management, and buy-ins.
 
 ### Communication and Processing Failures
 
@@ -405,7 +392,7 @@ Failures involving NSCC clearing obligations should be distinguished from failur
 
 ### Canada
 
-The Canadian Depository for Securities (CDS) operates Canadian clearing and settlement infrastructure through CDSX.
+CDSX is operated by CDS Clearing and Depository Services Inc.; see the [US and Canadian infrastructure comparison](../settlement/us_and_canadian_settlement_systems.md).
 
 Canadian participants may encounter exceptions involving:
 
@@ -437,3 +424,10 @@ They may arise during:
 Effective exception management involves detecting, classifying, investigating, correcting, verifying, escalating, and documenting discrepancies.
 
 Most importantly, an operational exception does not automatically constitute a participant default. Formal default procedures apply when the relevant conditions defined by the clearing organization's rules are met.
+
+## Review Questions
+
+1. How does exception severity differ from the question of whether a formal default occurred?
+2. Why can a communication failure require duplicate prevention rather than immediate resubmission?
+3. How can an earlier trade-capture problem propagate into margin or settlement problems?
+4. What evidence should be retained before a clearing exception is closed?

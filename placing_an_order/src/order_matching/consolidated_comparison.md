@@ -2,19 +2,19 @@
 
 | Exchange / venue | Trading mechanism | Priority rules | Allocation rules | Price formation |
 |-----------------|-----------------|----------------|-----------------|----------------|
-| NYSE | Continuous + auctions | Price + parity-specific priority | Parity | Resting price + auction price |
-| Nasdaq | Continuous + crosses | Price / Display / Time | Sequential | Resting price + cross price |
-| NYSE Arca | Continuous + auctions | Price / Time | FIFO | Resting price + auction price |
-| Cboe EDGX | Continuous + auctions | Price / Time + Retail Priority overlay | Sequential with retail priority | Resting price + auction price |
-| IEX | Continuous | Price / Time-oriented | Primarily sequential | Resting price |
-| TSX | Continuous + auctions | Price / Broker / Long Life / Time | Sequential by priority hierarchy | Resting price + auction price |
-| TSXV | Continuous + auctions | Price / Broker / Long Life / Time | Sequential by priority hierarchy | Resting price + auction price |
-| Cboe NEO-L | Continuous + auctions | Participant-category priority | Venue-specific | Resting price + auction price |
-| Cboe NEO-N | Continuous | Size / Time, with participant priority | Size-Time | Resting price |
-| Cboe NEO-D | Continuous, hidden | Price / Time | Sequential | Resting or pegged-price execution |
-| Cboe MATCHNow | Dark continuous + randomized call auctions | Venue-specific | Venue-specific | Reference-price and auction mechanisms |
-| CSE | Continuous, lit and dark | Price / Firm / Time | Sequential | Resting price |
-| CSE2 | Continuous, lit and dark | Price / Time | Sequential | Resting price |
+| [NYSE](nyse.md) | Continuous + auctions | Price + parity-specific priority | Parity | Resting price + auction price |
+| [Nasdaq](nasdaq.md) | Continuous + crosses | Price / Display / Time | Sequential | Resting price + cross price |
+| [NYSE Arca](nyse_arca.md) | Continuous + auctions | Price / Time | FIFO | Resting price + auction price |
+| [Cboe EDGX](cboe_us.md) | Continuous + auctions | Price / Time + Retail Priority overlay | Sequential with retail priority | Resting price + auction price |
+| [IEX](iex.md) | Continuous | Price / Time-oriented | Primarily sequential | Resting price |
+| [TSX](tsx.md) | Continuous + auctions | Price / Broker / Long Life / Time | Sequential by priority hierarchy | Resting price + auction price |
+| [TSXV](tsxv.md) | Continuous + auctions | Price / Broker / Long Life / Time | Sequential by priority hierarchy | Resting price + auction price |
+| [Cboe NEO-L](cboe_canada.md) | Continuous + auctions | Participant-category priority | Venue-specific | Resting price + auction price |
+| [Cboe NEO-N](cboe_canada.md) | Continuous | Size / Time, with participant priority | Size-Time | Resting price |
+| [Cboe NEO-D](cboe_canada.md) | Continuous, hidden | Price / Time | Sequential | Resting or pegged-price execution |
+| [Cboe MATCHNow](cboe_canada.md) | Dark continuous + randomized call auctions | Venue-specific | Venue-specific | Reference-price and auction mechanisms |
+| [CSE](cse.md) | Continuous, lit and dark | Price / Firm / Time | Sequential | Resting price |
+| [CSE2](cse.md) | Continuous, lit and dark | Price / Time | Sequential | Resting price |
 
 ## Notes
 
@@ -54,3 +54,9 @@ The resulting price is used to execute eligible orders at the opening.
 Market on Open+1
 
 This differs from continuous matching, where an incoming marketable order generally executes against resting orders at their prices.
+
+## Review Questions
+
+1. How do priority, allocation, and price formation represent different design choices?
+2. Why does an exchange-specific table provide more context than calling a venue “price-time”?
+3. How can auctions and continuous trading coexist within the same exchange?

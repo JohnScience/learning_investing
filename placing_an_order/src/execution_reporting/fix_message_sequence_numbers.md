@@ -137,10 +137,15 @@ FIX sequence numbers and execution identifiers serve different purposes.
 | `ClOrdID` | 11 | Client order | Identifies an order submitted by the client |
 | `OrderID` | 37 | Order | Identifies an order assigned by the broker or venue |
 
-For example, two different FIX messages can have different `MsgSeqNum` values while referencing the same execution event.
-
-This can happen when a message is retransmitted.
+For example, a session retransmission preserves the original `MsgSeqNum` and marks the message with `PossDupFlag`. A separate application message can refer to an earlier execution, such as when a correction uses `ExecRefID`, while having its own sequence number.
 
 Conversely, a single order can produce multiple execution reports, each with its own `MsgSeqNum` and `ExecID`.
 
 **Key takeaway:** FIX sequence numbers provide session-level message ordering and recovery. They help trading systems detect missing messages and recover communication without confusing message delivery with the identification of individual orders or executions.
+
+## Review Questions
+
+1. Why must FIX session sequence numbers be maintained independently in each communication direction?
+2. How does a Resend Request differ from a Sequence Reset with Gap Fill?
+3. Why does `PossDupFlag` require application-level duplicate handling rather than automatic rejection?
+4. How can sequence recovery succeed even if an execution event was never processed correctly?

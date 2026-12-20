@@ -43,3 +43,9 @@ Clearing involves several types of participants and infrastructure providers:
 * **Custodians and Settlement Participants**: Institutions involved in maintaining securities accounts and fulfilling settlement obligations.
 
 The same institution may perform multiple roles. For example, a broker-dealer may also be a clearing member.
+
+## Review Questions
+
+1. How does clearing transform executed trades into obligations for settlement?
+2. Why are trade matching and reconciliation different clearing activities?
+3. How can CCP and bilateral clearing coexist within the broader clearing process?

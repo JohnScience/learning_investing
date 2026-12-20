@@ -29,24 +29,7 @@ These models differ in how counterparty exposure is structured, how obligations 
 
 ### Central Counterparty Clearing
 
-In central counterparty clearing, eligible executed trades are submitted to a clearing organization that operates a central counterparty (CCP).
-
-The CCP interposes itself between the original buyer and seller through a legal mechanism such as **novation** or **open offer**.
-
-Under novation, the original trade is replaced by two contracts:
-
-1. The CCP becomes the buyer to the original seller.
-2. The CCP becomes the seller to the original buyer.
-
-As a result, the original counterparties no longer have direct contractual exposure to each other for the cleared transaction. Each instead faces the CCP.
-
-The CCP manages the resulting counterparty exposure through mechanisms such as:
-
-- Initial and variation margin.
-- Collateral requirements.
-- Default funds.
-- Position and exposure monitoring.
-- Default management procedures.
+In central counterparty clearing, the CCP becomes the counterparty to both sides of eligible transactions through a mechanism such as **novation** or **open offer**. Each clearing participant faces the CCP, which manages its resulting exposure through margin, collateral, and other risk controls.
 
 **Advantages:**
 
@@ -102,41 +85,7 @@ Another important distinction concerns how obligations are calculated and consol
 
 This is a separate dimension from whether trades are cleared through a CCP or bilaterally. Both CCP and bilateral arrangements can involve gross or net processing, depending on their rules and procedures.
 
-### Gross Clearing
-
-Under gross clearing, eligible transactions are processed separately, without consolidating obligations across multiple transactions.
-
-For example, suppose a participant executes:
-
-- A purchase of 100 shares.
-- A sale of 60 shares.
-
-Under gross processing, the two transactions remain separate securities obligations:
-
-| Transaction | Securities obligation |
-|---|---:|
-| Purchase | Receive 100 shares |
-| Sale | Deliver 60 shares |
-
-### Net Clearing
-
-Under net clearing, eligible transactions are consolidated into net obligations.
-
-Using the same example:
-
-| Transaction | Securities obligation |
-|---|---:|
-| Purchase | Receive 100 shares |
-| Sale | Deliver 60 shares |
-| **Net obligation** | **Receive 40 shares** |
-
-For simplicity, these examples consider only securities obligations, excluding cash payments, fees, and other settlement adjustments.
-
-Netting can reduce the number and size of transfers required for settlement.
-
-Depending on the arrangement, netting may occur bilaterally between counterparties or multilaterally through a clearing organization.
-
-See [Trade Netting](trade_netting.md) for details.
+Under gross processing, obligations remain separate; under net processing, eligible obligations are consolidated. Netting may occur bilaterally or multilaterally and can reduce the transfers required for settlement. See [Trade Netting](trade_netting.md) for worked examples and eligibility dimensions.
 
 ### Comparison
 
@@ -187,3 +136,9 @@ Central counterparty and bilateral clearing describe how contractual obligations
 Gross and net processing describe how resulting obligations are calculated and consolidated.
 
 These are complementary rather than competing classifications. Understanding both is essential for describing how executed trades progress through clearing and toward settlement.
+
+## Review Questions
+
+1. How do CCP and bilateral clearing differ in counterparty relationships?
+2. Why are gross-versus-net processing independent of CCP-versus-bilateral clearing?
+3. How can the same clearing market support both netting and trade-for-trade arrangements?

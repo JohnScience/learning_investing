@@ -29,3 +29,9 @@ An asset manager purchases securities for a fund. The fund's custodian receives 
 The precise division of responsibilities depends on the parties' contracts, market access, and system rules. A custodian's confirmation of an instruction is not necessarily confirmation that settlement is final.
 
 See [Settlement Instructions](settlement_instructions.md) and [Cash Settlement](cash_settlement.md).
+
+## Review Questions
+
+1. How do custodians and settlement banks support different sides of a securities settlement?
+2. Why can multiple custodians appear in the custody chain between an investor and a CSD?
+3. How can a settlement bank act for a participant without becoming responsible for the participant's trade obligations?

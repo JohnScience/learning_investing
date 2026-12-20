@@ -136,23 +136,7 @@ Further details are covered in:
 
 A CCP must be able to continue operating even if one or more clearing participants fail to meet their obligations.
 
-CCPs therefore establish default management procedures and financial resources designed to absorb losses resulting from participant defaults.
-
-A common mechanism is a default waterfall: a predefined sequence in which financial resources are used to cover losses.
-
-Depending on the CCP's rules and applicable regulations, the waterfall may include:
-
-1. The defaulting participant's available margin.
-2. The defaulting participant's contribution to the default fund.
-3. The CCP's dedicated financial resources.
-4. Contributions from non-defaulting participants to the default fund.
-5. Additional recovery resources and loss-allocation mechanisms, where applicable.
-
-The exact sequence and available resources vary between CCPs.
-
-Default management may also involve closing or transferring the defaulting participant's positions, hedging market exposure, and conducting auctions through which other clearing participants assume the positions.
-
-The objective is to manage the default without disrupting the clearing and settlement process.
+CCPs establish procedures to manage defaulted positions and apply financial resources according to their rules. A default waterfall specifies the order in which resources absorb losses; its composition and sequence vary by CCP. See [Default Management](default_management.md) for the waterfall, position management, and recovery.
 
 ## CCPs and Clearing Organizations
 
@@ -183,34 +167,15 @@ A clearing organization can operate a CCP service for eligible transactions whil
 
 **National Securities Clearing Corporation (NSCC)**
 
-NSCC is a DTCC subsidiary that provides central counterparty clearing services for eligible US securities transactions.
-
-Its Continuous Net Settlement (CNS) system provides:
-
-- Central counterparty clearing through novation.
-- Multilateral netting of eligible transactions.
-- Continuous position management.
-- Margin and collateral-based risk management.
-- Coordination of settlement obligations through DTCC infrastructure.
-
-NSCC does not provide identical central counterparty treatment for every transaction it processes. Transactions outside CNS may follow alternative processing arrangements.
+NSCC provides CCP clearing for eligible transactions through CNS. Transactions outside CNS may follow different arrangements.
 
 ### Canada
 
 **CDS Clearing and Depository Services Inc. (CDS)**
 
-CDS operates Canada's principal securities clearing and settlement infrastructure through CDSX.
+CDS acts as CCP for eligible CDSX CNS transactions. CDSX Trade-for-Trade processing does not involve CCP novation before settlement.
 
-CDSX supports central counterparty clearing for eligible transactions through its CNS arrangement.
-
-Under this arrangement:
-
-- CDS becomes the counterparty to eligible transactions.
-- Transactions are consolidated into net obligations.
-- CDS manages the resulting counterparty exposure.
-- Settlement obligations are processed through CDSX.
-
-Other transactions may be processed through Trade-for-Trade arrangements without central counterparty novation.
+See [US and Canadian Settlement Systems](../settlement/us_and_canadian_settlement_systems.md) for the institutional and infrastructure comparison.
 
 ## Benefits and Limitations of Central Counterparties
 
@@ -247,3 +212,10 @@ It manages the resulting exposures through position management, netting, margin 
 NSCC in the United States and CDS in Canada provide central counterparty clearing services for eligible equity transactions.
 
 Central counterparty clearing is therefore a fundamental mechanism for reducing bilateral counterparty exposure and coordinating risk management across financial markets.
+
+## Review Questions
+
+1. How does a CCP replace direct bilateral exposure with CCP-facing obligations?
+2. Why is novation not the only legal mechanism that can establish a CCP's counterparty role?
+3. How do margin, collateral, and default management address different parts of CCP risk?
+4. Why can CCP clearing reduce bilateral exposure without eliminating market or liquidity risk?

@@ -240,7 +240,7 @@ NSCC's default-management framework should be distinguished from that of other U
 
 ### Canada
 
-The Canadian Depository for Securities (CDS) operates Canadian clearing and settlement infrastructure, including CDSX.
+CDS Clearing and Depository Services Inc. operates CDSX; see [US and Canadian Settlement Systems](../settlement/us_and_canadian_settlement_systems.md).
 
 Default-management procedures depend on the relevant CDS service, participant obligations, and applicable rules.
 
@@ -279,3 +279,10 @@ Its main stages include:
 - Protecting customer positions and supporting portability where possible.
 
 The purpose is to contain the effects of a participant default, protect the clearing system, and maintain the continuity of clearing and settlement services.
+
+## Review Questions
+
+1. What conditions distinguish a formal participant default from an ordinary clearing exception?
+2. How does the order of a default waterfall influence loss allocation?
+3. Why might auction, transfer, or liquidation be preferable in different market conditions?
+4. How does customer portability depend on account structures and accepting clearing members?

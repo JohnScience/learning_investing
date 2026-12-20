@@ -65,21 +65,7 @@ For example, a broker might receive execution reports with session sequence numb
 
 This indicates a potential gap in the FIX session.
 
-### FIX recovery mechanisms
-
-FIX provides session-level mechanisms for detecting and recovering missing messages:
-
-| Mechanism | FIX message | Purpose |
-|-----------|-------------|---------|
-| Resend Request | `35=2` | Requests retransmission of missing messages. |
-| Sequence Reset | `35=4` | Advances or resets the expected sequence number, including through a gap-fill procedure. |
-| PossDupFlag | Tag 43 | Indicates that a message may have been retransmitted. |
-
-When a sequence gap is detected, the receiving system can request the missing messages using a Resend Request.
-
-The sending system can retransmit stored messages or use a Sequence Reset with Gap Fill when messages are intentionally skipped under FIX session rules.
-
-After recovery, the broker must ensure that retransmitted execution reports are not applied twice.
+FIX session recovery can request retransmission or use a gap fill where appropriate; see [FIX Message Sequence Numbers](fix_message_sequence_numbers.md) for the mechanisms. After recovery, the broker must ensure that retransmitted execution reports are not applied twice.
 
 ## Processing Strategy
 
@@ -105,3 +91,10 @@ A simplified processing workflow looks like this:
 - **Correction handling:** Do not simply discard every report that appears older than the current order state. An execution correction or cancellation may legitimately refer to an earlier execution.
 
 **Key takeaway:** Reliable execution reporting requires more than receiving messages in sequence. Trading systems must detect duplicates, recover missing messages, correlate execution events, and maintain consistent order state even when communication or processing does not occur in the expected order.
+
+## Review Questions
+
+1. Why can processing the same execution twice be worse than receiving it out of order?
+2. How do session sequence and business-event sequencing serve different purposes?
+3. Why is the latest cumulative quantity not always sufficient evidence that all events were processed in logical order?
+4. How should correction or cancellation reports be handled differently from ordinary newer fills?

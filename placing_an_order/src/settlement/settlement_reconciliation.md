@@ -18,13 +18,7 @@ Comparisons must account for timing, cutoffs, partial settlement, netting, and t
 
 ## Resolving a Break
 
-A **break** is a discrepancy between records. A typical workflow is:
-
-1. Identify and record the affected trade, position, or payment.
-2. Determine whether the difference is a timing issue or an actual error.
-3. Investigate with the relevant parties using source records and system statuses.
-4. Correct the instruction or internal record with appropriate authorization.
-5. Confirm the outcome and close or escalate the break.
+A **break** is a discrepancy between records. The [general reconciliation workflow](../execution_reporting/reconciliation.md#how-reconciliation-is-performed) applies: investigate whether a break reflects timing or an error, make authorized corrections, and verify or escalate the outcome.
 
 For example, if an internal record shows 100 shares received but the custodian reports only 60, the remaining 40 may be pending, failed, or incorrectly recorded. The operator should verify the actual settlement status before changing records.
 
@@ -33,3 +27,9 @@ For example, if an internal record shows 100 shares received but the custodian r
 Unresolved breaks should be assigned, aged, and escalated according to risk and internal procedures. Controls may include independent review, audit trails, exception reporting, and follow-up on aged fails.
 
 Reconciliation supports confidence in recorded outcomes, but it does not itself create settlement finality. See [Settlement Finality](settlement_finality.md).
+
+## Review Questions
+
+1. How does settlement reconciliation verify more than whether a trade matched?
+2. Why can a 60-share delivered position and a 100-share expected position require investigation rather than an automatic correction?
+3. Which breaks should remain open until system status and source records can confirm the outcome?

@@ -32,3 +32,9 @@ The cycle identifies when settlement is scheduled; actual completion depends on 
 
 - [SEC: Shortening the Securities Transaction Settlement Cycle](https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq)
 - [Canadian Securities Administrators: Move to T+1 settlement](https://www.securities-administrators.ca/news/csa-announces-adoption-of-amendments-to-national-instrument-24-101-institutional-trade-matching-and-settlement/)
+
+## Review Questions
+
+1. Why is T+1 a business-day calculation rather than simply one calendar day?
+2. How can institutional matching and funding deadlines affect settlement even when the settlement date is not reached?
+3. Why might the scheduled settlement date not represent the actual completion date?

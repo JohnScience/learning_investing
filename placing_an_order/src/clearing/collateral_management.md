@@ -161,3 +161,24 @@ Potential concentration dimensions include:
 
 - Issuer.
 - Security type.
+- Currency.
+- Maturity.
+
+Limits depend on the clearing organization's rules and may apply alongside eligibility requirements and haircuts. A participant that exceeds a limit may need to provide other eligible collateral or adjust its allocation.
+
+## Monitoring and Release
+
+Participants and clearing organizations monitor collateral values, eligibility, and concentration as prices, positions, and requirements change. If recognized collateral becomes insufficient, the participant may need to provide additional eligible assets by the applicable deadline.
+
+Collateral may be substituted or released when permitted by the clearing organization's rules, provided the remaining assets continue to satisfy applicable obligations. Transfers, custody records, and recognized values must be reconciled; see [Clearing Reconciliation](clearing_reconciliation.md).
+
+## Summary
+
+Collateral management makes eligible assets available to secure clearing obligations. Valuation adjustments, concentration limits, and ongoing monitoring help ensure that those assets remain adequate and available.
+
+## Review Questions
+
+1. Why might a high-quality security receive a haircut before its value is recognized?
+2. How do eligibility, valuation, and concentration limits address different collateral risks?
+3. How can collateral remain sufficient in one dimension while failing in another?
+4. What operational records must be reconciled when collateral is substituted or released?

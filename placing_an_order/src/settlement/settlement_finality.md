@@ -28,3 +28,9 @@ Delivery versus payment links the two legs and reduces principal risk, but it is
 Finality depends on matters such as the governing jurisdiction, system designation, participant agreements, default rules, and the settlement asset. Cross-border activity may involve more than one legal framework and multiple intermediaries.
 
 Participants should use authoritative system documentation and their legal and operational procedures to determine when a particular obligation is discharged. See [Settlement Reconciliation](settlement_reconciliation.md) for the controls used to verify recorded outcomes.
+
+## Review Questions
+
+1. Why can acceptance or a displayed account credit occur before settlement becomes final?
+2. How might securities and cash legs reach finality at different times in the same settlement day?
+3. What makes finality a legal as well as an operational concept?

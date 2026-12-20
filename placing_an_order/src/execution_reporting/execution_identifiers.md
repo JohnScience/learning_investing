@@ -53,3 +53,9 @@ A retail investor submits an order through a brokerage application:
 The broker forwards the order to the venue, preserving the client order identifier and receiving the venue's order identifier in the acknowledgement.
 
 Important nuance: In a multi-intermediary routing chain, different systems may assign their own order identifiers. A broker may maintain an internal order ID, a client order ID, and one or more venue-specific order IDs to correlate the order across systems.
+
+## Review Questions
+
+1. Why does `ExecID` change while `ClOrdID` and `OrderID` remain stable across fills?
+2. How does `ExecRefID` support corrections and cancellations without replacing the original event history?
+3. Which identifier relationships are useful in a multi-intermediary routing chain?

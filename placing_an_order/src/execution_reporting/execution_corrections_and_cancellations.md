@@ -143,3 +143,10 @@ Relevant `ExecType` values:
 FIX defines how these events are communicated between trading systems. It does not itself authorize a trade correction or cancellation; that authority comes from the applicable marketplace rules and procedures.
 
 **Key takeaway:** An order cancellation stops further execution of an active order. An execution cancellation invalidates an already reported trade. An execution correction amends the details of an already reported trade.
+
+## Review Questions
+
+1. Why is an execution cancellation distinct from cancelling an active order remainder?
+2. How does `ExecRefID` preserve the relationship between an original report and a later correction or cancellation?
+3. Why might a broker need to update clearing and internal records after an execution correction?
+4. How does a sequence of corrections differ from an initial execution and a later cancellation?

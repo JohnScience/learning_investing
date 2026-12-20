@@ -109,15 +109,7 @@ Reconciliation must account for execution corrections and cancellations.
 
 An execution report can subsequently be corrected or canceled. Consequently, comparing only the original execution reports may produce an incorrect result.
 
-FIX represents these events using `ExecType` (tag 150):
-
-| ExecType | Value | Meaning |
-|---|---|---|
-| Trade | `F` | Reports an execution |
-| Trade Correct | `G` | Reports a correction to an earlier execution |
-| Trade Cancel | `H` | Reports cancellation of an earlier execution |
-
-A correction or cancellation is a new report event with its own `ExecID`. `ExecRefID` identifies the previous execution report to which it applies.
+A correction or cancellation is a new report event with its own `ExecID`. `ExecRefID` identifies the previous execution report to which it applies. See [Execution Corrections and Cancellations](execution_corrections_and_cancellations.md) for the FIX event types and correction chain.
 
 A reconciliation process must account for the entire event history and determine the effective execution state rather than simply summing every reported execution.
 
@@ -155,7 +147,7 @@ Therefore, systems may need application-level reconciliation even after successf
 
 ## How reconciliation is performed
 
-A typical reconciliation workflow consists of the following stages:
+The same general workflow applies to execution, clearing, and settlement reconciliation, although the records and responsible parties differ:
 
 1. **Collect records:** Obtain relevant order, execution, trade, position, or cash records from the systems being compared.
 2. **Normalize records:** Convert records into a comparable representation, accounting for different identifiers, formats, and conventions.
@@ -237,3 +229,10 @@ It supports:
 - Auditability and regulatory recordkeeping.
 
 In short, reconciliation ensures that the different systems involved in trading maintain a consistent representation of what happened.
+
+## Review Questions
+
+1. How does execution reconciliation differ from clearing reconciliation?
+2. Why can successful FIX session recovery coexist with incorrect business records?
+3. How should a reconciliation system treat a correction or cancellation so that it does not add a new fill?
+4. What evidence would distinguish a timing discrepancy from an actual missing execution?

@@ -140,6 +140,8 @@ The following roles should be distinguished:
 
 One institution may perform multiple roles.
 
+See [Central Securities Depositories](../settlement/central_securities_depositories.md) and [Custodians and Settlement Banks](../settlement/custodians_and_settlement_banks.md) for the settlement-specific roles.
+
 For example, a large broker-dealer may execute transactions, act as a clearing member, maintain customer accounts, and provide custody-related services.
 
 However, these responsibilities are conceptually distinct and may be performed by separate institutions.
@@ -336,3 +338,10 @@ Other brokers may access clearing services indirectly through correspondent clea
 Custodians, settlement banks, and depository participants perform additional functions within the broader post-trade infrastructure.
 
 The distinction between executing brokers, clearing brokers, clearing members, and settlement participants is essential for understanding how transactions move from execution through clearing and settlement.
+
+## Review Questions
+
+1. How does an introducing broker's role differ from that of a clearing member?
+2. Why can one institution perform several distinct post-trade roles?
+3. How does correspondent clearing transfer operational responsibilities across the broker chain?
+4. What obligations remain with a clearing member even if it relies on other intermediaries?

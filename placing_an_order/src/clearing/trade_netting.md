@@ -223,7 +223,7 @@ The participant must pay $6,000 rather than processing the individual payment ob
 
 Payment netting may be performed separately from securities position netting, depending on the clearing and settlement arrangements.
 
-In delivery-versus-payment settlement systems, the resulting securities and payment obligations are coordinated to ensure that the corresponding transfers occur together.
+In [delivery-versus-payment settlement](../settlement/delivery_versus_payment.md), securities delivery and payment are linked under the system's rules. The timing and finality of the two legs depend on the settlement model.
 
 ## Continuous Net Settlement (CNS)
 
@@ -317,32 +317,11 @@ Similarly, netting can exist in bilateral clearing arrangements without a CCP.
 
 ### United States: NSCC Continuous Net Settlement
 
-The National Securities Clearing Corporation (NSCC) operates Continuous Net Settlement (CNS) as its principal equity clearing service.
-
-CNS provides:
-
-- Central counterparty clearing for eligible transactions.
-- Multilateral netting of securities positions.
-- Continuous position management.
-- Consolidated settlement obligations.
-- Risk management through margin and collateral requirements.
-
-Eligible transactions are incorporated into participants' net positions, and NSCC manages the resulting obligations.
-
-Transactions that are not eligible for CNS may be processed through alternative arrangements.
+NSCC's CNS service nets eligible securities positions by member and security. NSCC manages the resulting obligations, while securities deliveries are processed through DTC.
 
 ### Canada: CDSX Continuous Net Settlement
 
-CDS provides central counterparty clearing and netting services for eligible transactions through its CDSX infrastructure.
-
-Under its CNS arrangement:
-
-- CDS becomes the central counterparty to eligible transactions.
-- Eligible purchases and sales are consolidated into net positions.
-- CDS maintains the resulting participant obligations.
-- Net settlement obligations are processed through CDSX.
-
-CDSX also supports Trade-for-Trade processing for transactions that are not handled through CNS.
+CDS provides central counterparty clearing and netting for eligible transactions through CDSX CNS; CDSX also supports Trade-for-Trade processing. See [US and Canadian Settlement Systems](../settlement/us_and_canadian_settlement_systems.md) for the infrastructure and processing paths.
 
 ## Benefits and Risks of Trade Netting
 
@@ -383,3 +362,10 @@ In the United States, NSCC provides multilateral netting through its Continuous 
 In Canada, CDS provides CNS and Trade-for-Trade processing arrangements through CDSX.
 
 Trade netting is therefore an important component of post-trade infrastructure, reducing settlement activity and improving the efficiency of securities clearing and settlement.
+
+## Review Questions
+
+1. How does netting reduce settlement activity without eliminating the need to settle obligations?
+2. Why can netting dimensions such as security, date, and currency prevent otherwise offsetting trades from being consolidated?
+3. How do bilateral and multilateral netting differ in what obligations they aggregate?
+4. What remains different about CCP interposition and trade-for-trade processing even when both calculate obligations?

@@ -30,6 +30,8 @@ On the scheduled settlement date, the settlement system transfers the securities
 
 An investor usually accesses these services through intermediaries rather than holding a direct account at the CSD.
 
+See [Central Securities Depositories](central_securities_depositories.md) and [Custodians and Settlement Banks](custodians_and_settlement_banks.md) for their respective roles.
+
 ## Timing and Risk
 
 Many US and Canadian equity transactions follow a T+1 cycle: the scheduled settlement date is one applicable business day after the trade date. Other instruments and transactions may follow different terms.
@@ -41,3 +43,9 @@ See [Settlement Cycle and Timing](settlement_cycle_and_timing.md), [Delivery ver
 ## Summary
 
 Settlement completes the transfer of securities and payment after a trade. Its timing, participants, risk controls, and finality depend on the instrument and the infrastructure used.
+
+## Review Questions
+
+1. How does settlement differ from execution and clearing in what is actually completed?
+2. Why can a reported position appear in an account before settlement is final?
+3. How do intermediaries, CSDs, and settlement banks divide the responsibilities of a security transfer?

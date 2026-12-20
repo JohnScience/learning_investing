@@ -116,3 +116,10 @@ These are not mutually exclusive categories. An SOR can combine several of them.
 
 For example, a router might initially sweep displayed liquidity across protected exchanges, then place the remaining quantity passively on an ATS.
 
+## Review Questions
+
+1. How do liquidity and execution probability differ as routing considerations?
+2. Why might the lowest displayed ask not be the best destination for an entire order?
+3. How do split-routing and order instructions interact in a multi-venue execution strategy?
+4. Why does best execution consider outcomes beyond the immediate execution price?
+

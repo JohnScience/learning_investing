@@ -12,3 +12,9 @@ The CSE actually operates two separate books:
 - CSE: Price/Firm/Time priority.
 - CSE2: Price/Time priority.
 The CSE model is another example of participant-related priority in Canadian equities.
+
+## Review Questions
+
+1. How does CSE's Price/Firm/Time hierarchy differ from CSE2's Price/Time hierarchy?
+2. Why should lit and dark trading be distinguished within the CSE environment?
+3. How might participant identity affect an execution allocation on CSE?

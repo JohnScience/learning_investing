@@ -24,3 +24,9 @@ Order instructions and attributes | What conditions and execution instructions t
 One can also consider the 5th dimension, **Price formation rules**, which describe how the market determines the transaction price based on the available orders and market conditions. Examples include: Continuous price discovery, Call auction price determination, Reference price mechanisms.
 
 The table above is a taxonomy of the components and rules of an order-matching system, rather than a list of mutually exclusive matching algorithms.
+
+## Review Questions
+
+1. How do trading mechanism, priority, allocation, and price formation describe different aspects of matching?
+2. Why can two exchanges use price priority but still produce different allocations?
+3. How do order instructions alter the way an order participates in matching?

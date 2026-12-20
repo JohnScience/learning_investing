@@ -21,3 +21,9 @@ Suppose three orders are resting at the same price:
 An incoming order from Broker X can match with C before B, even though C arrived later. This is because broker preference takes precedence over ordinary time priority in the applicable circumstances.
 
 TSX also supports Long Life orders, which receive a priority benefit for committing liquidity to the book for a minimum resting period. The resulting hierarchy is Price/Broker/Long Life/Time.
+
+## Review Questions
+
+1. How does broker preferencing change the normal priority expected from a later-arriving order?
+2. Why does Long Life status appear before time in the TSX hierarchy?
+3. How do auction prices differ from continuous executions in the TSX book?

@@ -14,6 +14,8 @@ Confirmation or affirmation indicates agreement on details; it does not mean the
 
 Settlement matching compares the instructions submitted by the delivering and receiving parties, or by their agents, against the fields required by the settlement system.
 
+This differs from [clearing trade matching](../clearing/trade_capture_and_matching.md#trade-matching), which compares records of an executed transaction.
+
 For example:
 
 | Field | Deliverer's instruction | Receiver's instruction |
@@ -32,3 +34,9 @@ The fields and tolerance rules are system-specific. Some flows use matched or ce
 Participants investigate discrepancies against the trade record and authorized instructions, agree corrections with the relevant parties, and resubmit or amend as required. They also monitor deadlines and unmatched items.
 
 Matching reduces operational risk but does not guarantee that securities or cash will be available, nor that settlement has become final. See [Settlement Instructions](settlement_instructions.md) and [Settlement Failures and Buy-ins](settlement_failures_and_buy_ins.md).
+
+## Review Questions
+
+1. How does trade confirmation differ from settlement matching?
+2. Which discrepancies must be resolved before complementary settlement instructions can match?
+3. Why can matched instructions still fail to complete due to unavailable securities or cash?

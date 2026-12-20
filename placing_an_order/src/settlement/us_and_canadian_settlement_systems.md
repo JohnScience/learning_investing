@@ -17,7 +17,7 @@ Other processing arrangements and infrastructures exist; not every US securities
 
 ## Canada
 
-CDS Clearing and Depository Services Inc. provides clearing, settlement, and depository services. Its CDSX system supports processing for eligible Canadian securities, including continuous net settlement and trade-for-trade settlement.
+CDS Clearing and Depository Services Inc. is a subsidiary of The Canadian Depository for Securities Limited. The subsidiary provides clearing, settlement, and depository services and operates CDSX, which supports eligible Canadian securities processing, including continuous net settlement and trade-for-trade settlement.
 
 CDSX participants settle eligible cash and securities obligations under CDS rules and the relevant payment arrangements. Different instruments and transactions can follow different processing paths; not every Canadian transaction is processed through the same CDS service.
 
@@ -31,7 +31,7 @@ CDSX participants settle eligible cash and securities obligations under CDS rule
 | Example of another processing path | Eligible transactions processed outside CNS | Trade-for-trade settlement |
 | Cash arrangements | DTC and NSCC net funds settlement through settling banks and the Federal Reserve | CDS payment arrangements under applicable rules |
 
-T+1 became the standard for most covered US broker-dealer transactions on May 28, 2024; the Canadian equity and long-term debt markets moved on May 27, 2024. Exceptions, agreed terms, and applicable calendars matter in both markets.
+See [Settlement Cycle and Timing](settlement_cycle_and_timing.md) for the transition dates, exceptions, and business-day calendars.
 
 ## Cross-Border Considerations
 
@@ -44,5 +44,12 @@ See [Settlement Cycle and Timing](settlement_cycle_and_timing.md), [Central Secu
 - [DTCC: CNS](https://www.dtcc.com/products-and-services/clearing-settlement-services/equities-clearing/cns)
 - [DTCC: End-of-Day Funds Settlement](https://www.dtcc.com/products-and-services/clearing-settlement-services/equities-settlement/end-of-day-funds-settlement)
 - [CDS: Trade Clearing and Settlement](https://www.cds.ca/participants/settlement-and-clearing/trade-clearing-and-settlement?lang=en)
+- [Bank of Canada: Clearing and Settlement Systems](https://www.bankofcanada.ca/core-functions/financial-system/clearing-and-settlement-systems/)
 - [SEC: T+1 settlement FAQ](https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq)
 - [Canadian Securities Administrators: T+1 transition](https://www.securities-administrators.ca/news/csa-announces-adoption-of-amendments-to-national-instrument-24-101-institutional-trade-matching-and-settlement/)
+
+## Review Questions
+
+1. How do NSCC/DTC and CDS/CDSX divide clearing and securities settlement roles in their respective markets?
+2. Why can T+1 be shared across the US and Canada while payment and infrastructure arrangements differ?
+3. What additional risks arise when a transaction spans two clearing, depository, or currency systems?

@@ -144,123 +144,11 @@ Not every participant communicates directly with every institution. Some reconci
 
 ## Reconciliation Process
 
-A simplified reconciliation process consists of the following stages.
+The [general reconciliation workflow](../execution_reporting/reconciliation.md#how-reconciliation-is-performed) collects, normalizes, matches, compares, investigates, resolves, and verifies records. In clearing, the inputs include trade and position files, margin statements, collateral reports, settlement reports, and custodian and bank records.
 
-### 1. Data Collection
+Normalization may require mapping participant and account identifiers, currencies, timestamps, status codes, and position or cash sign conventions. Matching must account for one trade producing multiple records or several trades producing one net obligation. Differences in positions, cash, collateral, and status require investigation, subject to applicable tolerances.
 
-Relevant records are collected from the systems and institutions involved in the clearing process.
-
-Sources may include:
-
-- Clearing organization reports.
-- Trade and position files.
-- Settlement reports.
-- Margin statements.
-- Collateral reports.
-- Custodian statements.
-- Bank statements.
-- Internal clearing and accounting systems.
-
-Data may be delivered through APIs, messaging systems, file transfers, or reporting portals, depending on the infrastructure.
-
-### 2. Data Normalization
-
-Before comparison, records may need to be converted into a consistent representation.
-
-This can involve:
-
-- Standardizing security identifiers.
-- Normalizing participant and account identifiers.
-- Converting currencies and numeric formats.
-- Standardizing dates and timestamps.
-- Mapping transaction status codes.
-- Applying consistent sign conventions for positions and cash obligations.
-
-Normalization is important because different systems may represent the same financial event differently.
-
-### 3. Record Matching
-
-Records are matched using identifiers and relevant business attributes.
-
-Possible matching fields include:
-
-- Trade or transaction identifiers.
-- Security identifiers.
-- Participant identifiers.
-- Account identifiers.
-- Trade and settlement dates.
-- Quantities.
-- Amounts.
-
-Where a common identifier is unavailable, a combination of fields may be used.
-
-Matching should account for the possibility that one transaction may generate multiple records, or that several transactions may be consolidated into a single net obligation.
-
-### 4. Comparison
-
-Matched records are compared to identify differences.
-
-Comparisons may include:
-
-- Exact identifier matches.
-- Quantity differences.
-- Price differences.
-- Cash amount differences.
-- Position differences.
-- Settlement status differences.
-- Timing differences.
-
-Some differences may be acceptable within defined tolerances. Others require investigation.
-
-### 5. Discrepancy Classification
-
-Identified differences are classified to determine their likely cause and required action.
-
-Common categories include:
-
-| Discrepancy | Possible explanation |
-|---|---|
-| Missing record | Transaction not received or processed |
-| Duplicate record | Transaction processed or reported more than once |
-| Quantity mismatch | Incorrect quantity or incomplete processing |
-| Price mismatch | Incorrect execution or valuation data |
-| Status mismatch | Different processing stages or delayed updates |
-| Timing mismatch | Reports generated at different times |
-| Position mismatch | Missing trade, adjustment, transfer, or settlement |
-| Cash mismatch | Incorrect payment, fee, or settlement calculation |
-| Collateral mismatch | Transfer, valuation, or allocation discrepancy |
-
-### 6. Investigation and Resolution
-
-Discrepancies are investigated to establish the correct state of the transaction or obligation.
-
-Resolution may involve:
-
-- Requesting corrected records.
-- Reprocessing missing information.
-- Investigating rejected transactions.
-- Correcting participant or account allocations.
-- Reviewing settlement instructions.
-- Confirming completed transfers.
-- Escalating unresolved financial discrepancies.
-
-Corrections must follow the relevant clearing organization's rules and preserve an auditable record of the original and corrected information.
-
-### 7. Confirmation and Reporting
-
-Once discrepancies have been resolved, the affected records are reconciled again.
-
-The process should record:
-
-- Original discrepancy.
-- Identified cause.
-- Corrective action.
-- Responsible party.
-- Resolution status.
-- Relevant timestamps.
-- Supporting transaction references.
-
-Unresolved discrepancies remain subject to monitoring and escalation.
+Corrections must follow the clearing organization's rules and preserve an auditable record of the original discrepancy, cause, action, responsible party, timestamps, and outcome. Unresolved discrepancies remain subject to monitoring and escalation.
 
 ## Reconciliation Timing
 
@@ -398,7 +286,7 @@ NSCC and DTC are distinct infrastructures, so reconciliation procedures and reco
 
 ### Canada
 
-The Canadian Depository for Securities (CDS) operates Canadian clearing and settlement infrastructure through CDSX.
+CDS Clearing and Depository Services Inc. operates CDSX; its role is outlined in [US and Canadian Settlement Systems](../settlement/us_and_canadian_settlement_systems.md).
 
 Canadian participants reconcile relevant transaction, position, cash, securities, and collateral records against information provided by CDS and other institutions involved in settlement.
 
@@ -421,3 +309,10 @@ Its main activities include:
 - Maintaining auditable reconciliation records.
 
 Reconciliation is an ongoing control process that supports the accuracy, integrity, and reliability of clearing and settlement infrastructure.
+
+## Review Questions
+
+1. Why is clearing reconciliation broader than comparing two settlement statements?
+2. How can netting cause trade-level records and clearing records to appear different without representing an error?
+3. What information should be retained after a reconciliation break is corrected?
+4. How do intraday and end-of-day reconciliation detect different kinds of risk?

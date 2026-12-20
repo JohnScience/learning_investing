@@ -2,7 +2,7 @@
 
 Brokers communicate with exchanges through dedicated electronic trading interfaces, commonly called exchange gateways. These interfaces allow brokers to submit orders, modify or cancel them, receive execution reports, and synchronize order state.
 
-A broker generally does not implement its own order-matching engine when routing orders to an exchange. Instead, it relies on the exchange's matching engine to pair buy and sell orders based on price and time priority. This ensures a fair and transparent trading process, where orders are executed according to established market rules.
+A broker generally relies on the exchange's matching engine to pair buy and sell orders according to the venue's rules. Priority is not always based solely on price and time; see [Order Matching Process](order_matching_process.md).
 
 The broker connects to the exchange's trading infrastructure using protocols and connectivity arrangements approved by that exchange.
 
@@ -10,9 +10,9 @@ The broker connects to the exchange's trading infrastructure using protocols and
 
 One common protocol is the FIX (Financial Information eXchange) protocol, which standardizes the electronic communication of trade-related messages between brokers and exchanges. It's widely adopted across global financial markets for its reliability and interoperability.
 
- Nasdaq: OUCH and ITCH
+## Nasdaq: OUCH and ITCH
 
-Nasdaq, for example, provides OUCH (Order Update and Cancellation Handling) and ITCH (Integrated Tape for CHicago) protocols as part of its electronic trading infrastructure. These protocols enable brokers to efficiently submit, modify, and cancel orders, as well as receive real-time market data and execution reports.
+Nasdaq provides OUCH for order entry and updates on submitted orders. Its TotalView-ITCH feed distributes market data; it is not an order-entry interface. See Nasdaq's [OUCH specification](https://www.nasdaqtrader.com/content/technicalsupport/specifications/TradingProducts/OUCH5.0.pdf) and [TotalView-ITCH specification](https://beta.nasdaqtrader.com/content/technicalsupport/specifications/dataproducts/NQTVITCHSpecification.pdf).
 
 ## Toronto Stock Exchange and TSX Venture Exchange: TMX
 
@@ -46,4 +46,10 @@ There are actually three separate interfaces worth understanding:
 These are often separate protocols, sessions, and permission arrangements.
 
 For example, a broker might use FIX for order entry and ITCH for market-data consumption.
+
+## Review Questions
+
+1. How do order-entry, market-data, and post-trade interfaces serve different stages of the trading process?
+2. Why does OUCH serve a different purpose from Nasdaq TotalView-ITCH?
+3. How does a broker use exchange acknowledgements and execution reports to maintain its own order state?
 

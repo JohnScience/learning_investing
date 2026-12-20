@@ -199,19 +199,15 @@ Common examples include:
 
 The clearing organization identifies these discrepancies and applies the relevant exception-handling procedures.
 
-Depending on the nature of the discrepancy, participants may need to:
-
-1. Review their original execution records.
-2. Compare submitted information.
-3. Identify the incorrect or missing information.
-4. Submit corrections or additional records where permitted.
-5. Reconcile the resulting transaction status.
+Participants compare submissions with original execution records and correct or supply information where permitted. See [Clearing Failures and Exceptions](clearing_failures_and_exceptions.md) for the general investigation and escalation process.
 
 Trade discrepancies should be distinguished from execution corrections and cancellations.
 
 Execution corrections and cancellations originate from the trading or execution process and may result in updated transaction information being transmitted to clearing.
 
 By contrast, clearing exceptions concern the processing and consistency of transaction information within the clearing infrastructure.
+
+Trade matching compares records of an executed transaction. [Settlement matching](../settlement/settlement_matching_and_confirmation.md) compares delivery and payment instructions; the two controls are not interchangeable.
 
 ## Centralized and Bilateral Trade Capture Models
 
@@ -290,3 +286,10 @@ Trade matching compares corresponding transaction submissions where required to 
 Once accepted, transactions can proceed through central counterparty clearing, trade netting, and settlement according to the applicable clearing arrangements.
 
 In the United States, NSCC's Universal Trade Capture provides centralized trade capture and processing services. In Canada, CDSX provides trade processing functionality within the country's securities clearing and settlement infrastructure.
+
+## Review Questions
+
+1. How do trade capture and trade matching serve different processing purposes?
+2. Why might centralized submission eliminate the need for two bilateral records?
+3. How can a trade remain well captured but still fail a clearing eligibility or matching requirement?
+4. Why should clearing discrepancies be distinguished from execution corrections?

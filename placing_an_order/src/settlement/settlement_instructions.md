@@ -32,3 +32,9 @@ Participants check that instructions are complete, consistent with the trade, ac
 An accepted instruction is not itself proof of settlement. Participants must monitor its status through completion or resolve any exception.
 
 See [Settlement Matching and Confirmation](settlement_matching_and_confirmation.md) and [Settlement Reconciliation](settlement_reconciliation.md).
+
+## Review Questions
+
+1. Why can a complete trade economically but still fail because a settlement instruction is inaccurate?
+2. How do standing and transaction-specific instructions divide the information needed for settlement?
+3. What evidence would distinguish accepted instructions from completed final settlement?
