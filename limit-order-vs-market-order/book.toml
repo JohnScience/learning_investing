@@ -1,0 +1,6 @@
+[book]
+authors = ["Dmitrii Demenev"]
+language = "en"
+multilingual = false
+src = "src"
+title = "Limit Order vs Market Order"
